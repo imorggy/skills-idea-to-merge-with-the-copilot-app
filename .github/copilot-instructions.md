@@ -17,4 +17,4 @@ Project context Copilot should apply to every session in this repository.
 ## Persistence and hydration rules
 
 - Bookmarks are persisted in the browser using `localStorage`.
-- Browser-only code that accesses `localStorage` must run behind a `client:load` boundary so Astro SSR never touches browser APIs.
+- Browser-only code that accesses `localStorage` must run behind a client-side boundary, using either `client:load` or an inline `<script>`, so Astro static/SSR builds never touch `localStorage`.
